@@ -7,8 +7,6 @@ icon: material/form-select
 
 Los formularios permiten recopilar, validar y procesar datos enviados por los usuarios. En Django, puedes utilizar formularios para crear registros, actualizar información y comprobar que los datos ingresados cumplan con las reglas definidas por la aplicación.
 
-Por ejemplo, siguiendo con el caso de la tienda, los formularios pueden utilizarse para registrar productos, gestionar pedidos o actualizar los datos de una cuenta.
-
 ## Tipos de formularios
 
 Django proporciona el módulo `django.forms` para definir formularios y validar los datos antes de utilizarlos. Para ello, existen dos alternativas principales:

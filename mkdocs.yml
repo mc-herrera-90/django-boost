@@ -77,7 +77,7 @@ nav:
         - "sgr/index.md"
         - "sgr/activities/index.md" 
       "Nuam":
-        - "nuam/index.md"
+        - "proyectos/nuam/index.md"
 
 markdown_extensions:
   - abbr

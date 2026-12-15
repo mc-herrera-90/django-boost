@@ -5,7 +5,7 @@ icon: material/folder-multiple-plus
 
 # Gestionar y confugurar un entorno virtual
 
-Cuando instalamos [Python3](https://www.python.org/ "Sitio web de Python"){:target='blank'}, se crea un único entorno global compartido por todos los proyectos y todo el código de Python. Aunque es posible instalar [Django](https://www.djangoproject.com/ "Sitio web de Django"){:target=':_blank'} y otros paquetes en el entorno global, esto limita la posibilidad de gestionar múltiples versiones de cada paquete.
+Cuando instalamos [Python](https://www.python.org/ "Sitio web de Python"){:target='blank'}, se crea un único entorno global compartido por todos los proyectos y todo el código de Python. Aunque es posible instalar [Django](https://www.djangoproject.com/ "Sitio web de Django"){:target=':_blank'} y otros paquetes en el entorno global, esto limita la posibilidad de gestionar múltiples versiones de cada paquete.
 
 !!! warning "Cuidado al trabajar en el entorno global"
 
@@ -58,6 +58,10 @@ Existen varias herramientas para crear y gestionar entornos virtuales en Python.
 ### Administrar entornos con `venv`
 
 --8<-- "snippets/tools/venv.md"
+
+La principal diferencia es la ubicación del script de activación ya que depende del sistema operativo: en :fontawesome-brands-linux: Linux y :fontawesome-brands-apple: macOS se encuentra en el subdirectorio :octicons-file-directory-16: `bin/`, mientras que en :fontawesome-brands-windows: Windows está en :octicons-file-directory-16: `Scripts/`.
+
+![scripts de activación del entorno virtual windows y linux](../assets/images/scripts-activacion-venv-win-linux.webp)
 
 ---
 
