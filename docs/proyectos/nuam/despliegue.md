@@ -1,6 +1,8 @@
 ---
-title: "Desplegar Aplicacion en AWS"
+title: "Despliegue en AWS"
 ---
+
+# Desplegar Aplicacion en AWS
 
 !!! abstract "En resumen"
 
@@ -157,12 +159,12 @@ Finalmente, se deja el almacenamiento con los parámetros básicos y se hace cli
 
 El proceso suele tardar menos de un minuto.
 
-![configuración de red](../assets/aws/11-almacenamiento-predeterminado-y-lanzar-instancia.webp)
+![configuración de red](/blog/assets/aws/11-almacenamiento-predeterminado-y-lanzar-instancia.webp)
 /// caption
 **Figura 11**. Lanzar instancia
 ///
 
-![configuración de red](../assets/aws/12-instancia-operativa-volver-a-panel-ec2.webp)
+![configuración de red](/blog/assets/aws/12-instancia-operativa-volver-a-panel-ec2.webp)
 /// caption
 **Figura 12**. Instancia operativa
 ///
@@ -177,7 +179,7 @@ Este paso es clave porque la IP del EC2 cambia cada vez que se apaga o se reinic
 
 En el panel de EC2, se baja hasta la sección **Direcciones IP elásticas** para continuar con la configuración.
 
-![abrir panel de ip elasticas](../assets/aws/13-abrir-direcciones-ip-elasticas.webp)
+![abrir panel de ip elasticas](/blog/assets/aws/13-abrir-direcciones-ip-elasticas.webp)
 /// caption
 **Figura 13**. Acceder a Direcciones IP elásticas
 ///
@@ -188,7 +190,7 @@ Luego, se hace clic en:
 
 Esto abrirá el formulario para configurar la nueva dirección IP.
 
-![clic en asignar nueva ip elástica](../assets/aws/14-asignar-nueva-direccion-ip-elastica.webp)
+![clic en asignar nueva ip elástica](/blog/assets/aws/14-asignar-nueva-direccion-ip-elastica.webp)
 /// caption
 **Figura 14**. Asignar nueva dirección IP elástica
 ///
@@ -197,14 +199,14 @@ Se mantiene la configuración predeterminada y se hace clic en:
 
 <span class="aws-button">Asignar</span>
 
-![asociar la IP a una instancia](../assets/aws/15-configurar-y-clic-en-asignar.webp)
+![asociar la IP a una instancia](/blog/assets/aws/15-configurar-y-clic-en-asignar.webp)
 /// caption
 **Figura 15**. Configurar y asignar
 ///
 
 Una vez asignada la **IP elástica**, se hace clic sobre la IP para acceder a sus opciones.
 
-![acceder a las opciones de la IP elástica](../assets/aws/16-clic-en-la-ip-asignada.webp)
+![acceder a las opciones de la IP elástica](/blog/assets/aws/16-clic-en-la-ip-asignada.webp)
 /// caption
 **Figura 16**. Acceder a las opciones de la IP asignada
 ///
@@ -215,7 +217,7 @@ Dentro de sus opciones, se hace clic en:
 
 Para ingresar y vincularla a la instancia **EC2**.
 
-![clic en dirección de ip elástica asociada](../assets/aws/17-clic-en-direccion-ip-elastica-asociada.webp)
+![clic en dirección de ip elástica asociada](/blog/assets/aws/17-clic-en-direccion-ip-elastica-asociada.webp)
 /// caption
 **Figura 17**. Abrir el formulario para asociar esta IP elástica
 ///
@@ -224,7 +226,7 @@ En el formulario, se busca la instancia y se hace clic en:
 
 <span class="aws-button">Asociado</span>
 
-![clic en dirección de ip elástica asociada](../assets/aws/18-seleccionar-instancia-y-asociar.webp)
+![clic en dirección de ip elástica asociada](/blog/assets/aws/18-seleccionar-instancia-y-asociar.webp)
 /// caption
 **Figura 18**. Seleccionar instancia y asociar
 ///
@@ -237,14 +239,14 @@ Con una IP elástica asociada a la instancia, la conexión será más sencilla, 
 
 Ahora volvemos al panel principal de EC2 para acceder a la instancia.
 
-![ingresar a los detalles de la instancia](../assets/aws/19-ingresar-a-los-detalles-de-la-instancia.webp)
+![ingresar a los detalles de la instancia](/blog/assets/aws/19-ingresar-a-los-detalles-de-la-instancia.webp)
 /// caption
 **Figura 19**. Ingresar a los detalles de la instancia
 ///
 
 Ahora, hacemos clic en **Conectar** para acceder a las opciones de conexión de la instancia.
 
-![abrir opciones de conexión](../assets/aws/20-abrir-opciones-de-conexion.webp)
+![abrir opciones de conexión](/blog/assets/aws/20-abrir-opciones-de-conexion.webp)
 /// caption
 **Figura 20**. Instrucciones para conectar por SSH
 ///
@@ -253,14 +255,14 @@ Como podemos observar, la instancia muestra la **IP elástica** que asignamos pr
 
 Luego, en la pestaña **En el cliente SSH**, encontraremos las instrucciones y el comando necesario para conectarnos al servidor.
 
-![Conectar con el cliente ssh](../assets/aws/21-instrucciones-para-conectar-por-cliente-ssh.webp)
+![Conectar con el cliente ssh](/blog/assets/aws/21-instrucciones-para-conectar-por-cliente-ssh.webp)
 /// caption
 **Figura 21**. Instrucciones para conectar por SSH
 ///
 
 Ahora, debemos ubicarnos en la carpeta donde almacenamos la clave privada y utilizar **SSH** para conectarnos a la instancia mediante dicha clave.
 
-![Conectar con el cliente ssh](../assets/aws/22-realizar-conexion-a-la-instancia.webp)
+![Conectar con el cliente ssh](/blog/assets/aws/22-realizar-conexion-a-la-instancia.webp)
 /// caption
 **Figura 22**. Realizar primera conexión a la instancia
 ///
@@ -277,7 +279,7 @@ sudo apt update && sudo apt upgrade -y  # (1)!
 
 1. Actualiza los paquetes del sistema.
 
-![apt update and upgrade](../assets/aws/23-apt-update-and-upgrade.webp)
+![apt update and upgrade](/blog/assets/aws/23-apt-update-and-upgrade.webp)
 /// caption
 **Figura 23**. Actualización de los paquetes del sistema
 ///
@@ -290,14 +292,14 @@ sudo apt install python3-pip python3-venv git -y  # (1)!
 
 1. Instala Python, pip, entornos virtuales y Git.
 
-![resumen y aceptar la actualización](../assets/aws/24-instalar-las-herramientas--necesarias.webp)
+![resumen y aceptar la actualización](/blog/assets/aws/24-instalar-las-herramientas--necesarias.webp)
 /// caption
 **Figura 24**. Instalación de las herramientas necesarias
 ///
 
 Luego, verificamos las versiones instaladas para comprobar que las herramientas se hayan instalado correctamente.
 
-![Revisar versiones de Python y Git](../assets/aws/25-revisar-versiones-git-y-python.webp)
+![Revisar versiones de Python y Git](/blog/assets/aws/25-revisar-versiones-git-y-python.webp)
 /// caption
 **Figura 25**. Verificar las versiones de las herramientas
 ///
@@ -319,7 +321,7 @@ sudo chown -R $USER:$USER /var/www  # (2)!
 ???+ info "Ubicación del proyecto"
     Aunque el proyecto puede ubicarse en cualquier directorio, `/var/www` es una ubicación habitual para alojar aplicaciones web en servidores Linux.
 
-    ![crear el directorio del proyecto web](../assets/aws/crear-directorio-para-proyectos-web.webp)
+    ![crear el directorio del proyecto web](/blog/assets/aws/crear-directorio-para-proyectos-web.webp)
 
 A continuación, se accede al directorio `/var/www` y se clona el repositorio del proyecto.
 
@@ -328,7 +330,7 @@ cd /var/www
 git clone https://github.com/usuario/proyecto-sgr-delegaciones.git
 ```
 
-![Clonar proyecto](../assets/aws/26-clonar-proyecto.webp)
+![Clonar proyecto](/blog/assets/aws/26-clonar-proyecto.webp)
 /// caption
 **Figura 26**. Clonar proyecto desde GitHub
 ///
@@ -340,7 +342,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-![Preparar el entorno](../assets/aws/27-preparar-entorno-y-leer-requirements.txt.webp)
+![Preparar el entorno](/blog/assets/aws/27-preparar-entorno-y-leer-requirements.txt.webp)
 /// caption
 **Figura 27**. Preparar entorno virtual y ver archivo requirements.txt
 ///
@@ -450,7 +452,7 @@ Luego, al intentar instalar las dependencias del archivo :octicons-file-16: `req
     note: This error originates from a subprocess, and is likely not a problem with pip.
     ```
 
-![Preparar el entorno](../assets/aws/28-error-al-instalar-mysqlclient.webp)
+![Preparar el entorno](/blog/assets/aws/28-error-al-instalar-mysqlclient.webp)
 /// caption
 **Figura 28**. Error al instalar las dependencias de mysqlclient
 ///
@@ -585,7 +587,7 @@ Para solucionarlo, procedemos a instalar las herramientas necesarias para compil
     No VM guests are running outdated hypervisor (qemu) binaries on this host.
     ```
 
-![Instalar herramientas de compilación](../assets/aws/29-instalando-las-herramientas-de-compilacion.webp)
+![Instalar herramientas de compilación](/blog/assets/aws/29-instalando-las-herramientas-de-compilacion.webp)
 /// caption
 **Figura 29**. Instalando las herramientas y librerías para compilar mysqlclient
 ///
@@ -594,7 +596,7 @@ Con la instalación anterior, podemos repetir el proceso de instalación de las 
 
 --8<-- "snippets/posts/deploy-django-ec2/instalar-dependencias-con-exito.md"
 
-![instalar dependencias con éxito](../assets/aws/30-instalando-las-dependencias-del-proyecto-con-exito.webp)
+![instalar dependencias con éxito](/blog/assets/aws/30-instalando-las-dependencias-del-proyecto-con-exito.webp)
 /// caption
 **Figura 30**. Confirmar la instalación de las dependencias
 ///
@@ -637,7 +639,7 @@ Una vez finalizada la instalación, podemos comprobar que el servicio se encuent
 
 Si aparece como `active (running)`, MySQL se encuentra funcionando correctamente y listo para poder conectarse.
 
-![Instalar MySQL y verificar su funcionamiento](../assets/aws/31-instalar-mysql-server-y-verificar-su-funcionamiento.webp)
+![Instalar MySQL y verificar su funcionamiento](/blog/assets/aws/31-instalar-mysql-server-y-verificar-su-funcionamiento.webp)
 /// caption
 **Figura 31**. Instalar MySQL Server y verificar funcionamiento
 ///
@@ -703,7 +705,7 @@ Luego, ejecutamos los siguientes comandos:
 
 De esta manera, la aplicación Django utilizará `sgr_user` para acceder exclusivamente a la base de datos `sgr_db`, manteniendo separado el acceso de la aplicación respecto del usuario administrativo `root`.
 
-![Configurar usuario y base de datos del sistema](../assets/aws/32-configurar-usuario-y-base-de-datos.webp)
+![Configurar usuario y base de datos del sistema](/blog/assets/aws/32-configurar-usuario-y-base-de-datos.webp)
 /// caption
 **Figura 32**. Configurar usuario y base de datos del sistema
 ///
@@ -731,11 +733,11 @@ El proyecto incluye un archivo :octicons-file-16: `.env.example` como referencia
     │ GNU nano 8.7.1          .env                   ◀ Archivo .env     
     ├──────────────────────────────────────────────────┤
     │ DB_NAME=sgr_db                                 ◀ Nombre de la base se datos
-    │ DB_USER=sgr_user                               ◀ Nombre del usuario de MySQL
-    │ DB_PASSWORD=proPassword123_                    ◀ Password del usuario de MySQL      
-    │ DB_HOST=127.0.0.1                              ◀ Host de MySQL (dentro de ec2) 
-    │ DB_PORT=3306                                   ◀ Puerto de MySQL (es predeterminado) 
-    │ ENDPOINT_SERVICE_DRIVE=                        ◀ Servicio externo (opcional)
+    │ DB_USER=nuam_app                               ◀ Nombre del usuario de Postgres
+    │ DB_PASSWORD=<Password>                         ◀ Password del rol de Postgres     
+    │ DB_HOST=127.0.0.1                              ◀ Host de Postgres (dentro de ec2) 
+    │ DB_PORT=5432                                   ◀ Puerto de Postgres (es predeterminado) 
+    │ MONGO_URI=                                     ◀ URI de conexión a MongoDB (local o Atlas)
     │ ALLOWED_HOSTS=localhost,127.0.0.1,3.230.65.250 ◀ Hosts permitidos para la aplicación
     └──────────────────────────────────────────────────┘
     ```
@@ -745,7 +747,7 @@ El proyecto incluye un archivo :octicons-file-16: `.env.example` como referencia
 | ++ctrl+o++ | Guardar ( ++enter++ para confirmar ) |
 | ++ctrl+x++ | Salir     |
 
-![Configuración de las variables de entorno](../assets/aws/33-configurar-variables-de-entorno-de-mysql.webp)
+![Configuración de las variables de entorno](/blog/assets/aws/33-configurar-variables-de-entorno-de-mysql.webp)
 /// caption
 **Figura 33**. Configuración de las variables de entorno
 ///
@@ -760,7 +762,7 @@ Con las variables de entorno configuradas, ejecutamos las migraciones de Django 
 
 Este comando aplica las migraciones pendientes del proyecto y crea la estructura de la base de datos definida por los modelos de las aplicaciones.
 
-![Configuración de las variables de entorno](../assets/aws/34-ejecutar-migraciones-y-verificar-en-mysql.webp)
+![Configuración de las variables de entorno](/blog/assets/aws/34-ejecutar-migraciones-y-verificar-en-mysql.webp)
 /// caption
 **Figura 34**. Ejecutar migraciones y verificar en MySQL
 ///
@@ -771,7 +773,7 @@ Este comando aplica las migraciones pendientes del proyecto y crea la estructura
 
 Antes de probar la aplicación, debemos permitir el acceso al puerto `8000` desde el **Grupo de Seguridad** asociado a la instancia EC2. Para ello, agregamos una regla de entrada para dicho puerto.
 
-![Agregar puerto al grupo de seguridad](../assets/aws/35-agregar-puerto-en-las-reglas-de-entrada-para-probar-app.webp)
+![Agregar puerto al grupo de seguridad](/blog/assets/aws/35-agregar-puerto-en-las-reglas-de-entrada-para-probar-app.webp)
 /// caption
 **Figura 35**. Agregar nueva regla de entrada en el Grupo de Seguridad asociado a la instancia
 ///
@@ -811,7 +813,7 @@ Luego, accedemos desde el navegador a la IP pública de la instancia usando `htt
 
 De esta forma, comprobamos que la aplicación funciona correctamente antes de continuar con la configuración de Gunicorn y Nginx.
 
-![prueba de funcionamiento](../assets/aws/36-probar-funcionamiento-de-la-aplicacion.webp)
+![prueba de funcionamiento](/blog/assets/aws/36-probar-funcionamiento-de-la-aplicacion.webp)
 /// caption
 **Figura 36**. Comprobación de funcionamiento de la aplicación
 ///
@@ -862,7 +864,7 @@ Entonces, ejecutamos Gunicorn directamente para comprobar que pueda iniciar y at
     179.60.64.130 - - [27/Sep/2026:22:29:31 -0300] "GET /favicon.ico HTTP/1.1" 404 3204 "http://3.230.65.250:8000/accounts/login/?next=/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
     ```
 
-![prueba de funcionamiento de gunicorn](../assets/aws/37-probar-gunicorn-como-servidor-de-aplicaciones.webp)
+![prueba de funcionamiento de gunicorn](/blog/assets/aws/37-probar-gunicorn-como-servidor-de-aplicaciones.webp)
 /// caption
 **Figura 36**. Probando Gunicorn como servidor de aplicaciones
 ///
@@ -871,7 +873,7 @@ Una vez probado Gunicorn, lo configuramos como un servicio para mantenerlo dispo
 
 Para entender mejor el contexto, el esquema de comunicación sería:
 
-![flujo de la aplicación](../assets/aws/38-flujo-de-aplicacion-en-produccion.webp)
+![flujo de la aplicación](/blog/assets/aws/38-flujo-de-aplicacion-en-produccion.webp)
 /// caption
 **Figura 38**. Flujo de comunicación entre Nginx, Gunicorn, Django y MySQL
 ///
@@ -954,7 +956,7 @@ Revisamos que se encuentra operativo.
                 └─879 /var/www/proyecto-sgr-delegaciones/.venv/bin/python3 /var/www/proyecto-sgr-delegaciones/>
     ```
 
-![configurar gunicorn como servicio](../assets/aws/39-configurar-guniucorn-como-servicio.webp)
+![configurar gunicorn como servicio](/blog/assets/aws/39-configurar-guniucorn-como-servicio.webp)
 /// caption
 **Figura 39**. Configurando Gunicorn como servicio
 ///
@@ -967,20 +969,20 @@ Una vez configurado Gunicorn como servicio, continuamos con la configuración de
 
 Primero instalamos NGINX en la instancia:
 
-```bash title="Terminal"
+```bash title="Terminal ( ec2 )"
 sudo apt install nginx -y
 ```
 
 Después verificamos que el servicio se encuentre operativo y lo habilitamos.
 
-```bash title="Terminal"
+```bash title="Terminal ( ec2 )"
 sudo systemctl status nginx
 sudo systemctl enable nginx
 ```
 
 Creamos un archivo de configuración de Nginx para el sitio.
 
-```bash title="Terminal"
+```bash title="Terminal ( ec2 )"
 sudo nano /etc/nginx/sites-available/django
 ```
 
@@ -1012,20 +1014,20 @@ server {
 
 Ahora, se habilita el sitio y reinicia NGINX.
 
-```bash title="Terminal"
+```bash title="Terminal ( ec2 )"
 sudo ln -s /etc/nginx/sites-available/django /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl restart nginx
 ```
 
-![configurar nginx](../assets/aws/40-configurar-nginx-como-proxy-inverso.webp)
+![configurar nginx](/blog/assets/aws/40-configurar-nginx-como-proxy-inverso.webp)
 /// caption
 **Figura 40**. Configurando Nginx como proxy inverso
 ///
 
 Finalmente, podemos comprobar que la aplicación se encuentra operativa desde la IP pública.
 
-![configurar nginx](../assets/aws/41-aplicacion-operativa-en-ip-publica.webp)
+![configurar nginx](/blog/assets/aws/41-aplicacion-operativa-en-ip-publica.webp)
 /// caption
 **Figura 41**. Aplicación operativa en la IP pública
 ///

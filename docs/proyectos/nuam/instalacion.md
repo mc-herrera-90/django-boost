@@ -8,6 +8,9 @@
 
 ## Instalación paso a paso
 
+- [instalación estándar de Python en Windows](https://speakerdeck.com/player/bc729009adbc4ca78c81dfade6b9133b){ data-dialog="iframe" data-dialog-title="Instalación de Python" }
+- [instalación estándar de Postgres en Windows](https://speakerdeck.com/player/2218dba173a64f4d9edad55ad098aa0c){ data-dialog="iframe" data-dialog-title="Instalación de Postgres" }
+
 ### 1. Clonar el repositorio y crear el entorno virtual
 
 === ":fontawesome-brands-windows: Windows"
@@ -115,6 +118,11 @@ Ejecución de migraciones y poblamiento inicial de la base de datos.
 
 Abrir en el navegador: `http://127.0.0.1:8000/login/`
 
+![Levantar el servidor en local](../../assets/nuam/levantar-servidor-en-local.gif)
+/// caption
+Levantar la aplicación con el servidor de desarrollo.
+///
+
 ## Cuentas de prueba configuradas por `seed_nuam`
 
 | Usuario | Contraseña | Rol | Corredora asociada | Alcance de acceso |
@@ -127,13 +135,13 @@ Abrir en el navegador: `http://127.0.0.1:8000/login/`
 
 Para ejecutar las **29 pruebas automatizadas** (funcionales, seguridad, sincronización Outbox, valores de borde y estrés):
 
-```bash
-python manage.py test -v 2
+```bash title="Terminal ( con el entorno virtual activado )"
+(.venv) python manage.py test -v 2
 ```
 
 Para reintentar manualmente o mediante tarea programada (`cron`) el envío de eventos pendientes desde `outbox_log` hacia MongoDB Atlas:
 
-```bash
+```bash title="Terminal ( con el entorno virtual activado )"
 python manage.py procesar_outbox --limite 100
 ```
 
